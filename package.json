@@ -1,16 +1,26 @@
 {
   "name": "subtitle-conversion",
   "version": "1.0.0",
-  "description": "Convert SRT subtitle files to Word documents for learning purposes",
+  "description": "Convert SRT subtitle files to Word documents and extract English content from mixed documents",
   "main": "srt-to-word.js",
   "scripts": {
     "start": "node srt-to-word.js",
-    "convert": "node srt-to-word.js"
+    "convert": "node srt-to-word.js",
+    "extract-english": "node extract-english-auto.js"
   },
   "dependencies": {
-    "docx": "^8.5.0"
+    "docx": "^8.5.0",
+    "mammoth": "^1.11.0"
   },
-  "keywords": ["subtitle", "srt", "word", "conversion", "learning"],
+  "keywords": [
+    "subtitle",
+    "srt",
+    "word",
+    "conversion",
+    "learning",
+    "english",
+    "extraction"
+  ],
   "author": "",
   "license": "MIT"
 }
